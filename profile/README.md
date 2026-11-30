@@ -8,7 +8,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are in [rdSuite â
 | **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | soon | soon | soon |
 | **rdNexus** | All-mode operations centre: FT8/FT4, CW, SSB, RTTY, SSTV | soon | soon | soon |
 | **rdAgent** | Remote station agent for transceiver, amplifier and tuner | soon | | |
-| **rdCat** | CAT and rigctld bridge for FlexRadio | | soon | |
+| **rdCat** | CAT and rigctld bridge for FlexRadio | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
 | **rdCluster** | DX cluster client | soon | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
 | **rdBridge** | Two-way sync bridge for macOS | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.0) | |
 

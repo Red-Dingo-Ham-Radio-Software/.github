@@ -10,7 +10,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are in [rdSuite â
 | **rdAgent** | Remote station agent for transceiver, amplifier and tuner | soon | | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio | | soon | |
 | **rdCluster** | DX cluster client | soon | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
-| **rdBridge** | Two-way sync bridge for macOS | | soon | |
+| **rdBridge** | Two-way sync bridge for macOS | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.0) | |
 
 ## Registration
 

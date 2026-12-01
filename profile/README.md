@@ -5,7 +5,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are in [rdSuite â
 | Program | What it does | Windows | macOS | Linux |
 |---|---|---|---|---|
 | **rdSkimmer** | CW skimmer for FlexRadio, TCI radios and receive-only SDRs | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdSkimmer-2.0.0) | | |
-| **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | soon | [3.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.1) | soon |
+| **rdLog** | Logbook: logging, DX cluster, awards, contests, station control | [3.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.1) | [3.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdLog-3.0.1) | soon |
 | **rdNexus** | All-mode operations centre: FT8/FT4, CW, SSB, RTTY, SSTV | soon | soon | soon |
 | **rdAgent** | Remote station agent for transceiver, amplifier and tuner | soon | | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |

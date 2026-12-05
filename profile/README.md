@@ -11,11 +11,8 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are in [rdSuite â
 | **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) | |
 | **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.10.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) | | |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
-| Settings: radio and GUI station | Settings: antennas and drive per band |
-|---|---|
-| ![Radio settings](screenshots/rdAgent/settings-radio.png) | ![Band settings](screenshots/rdAgent/settings-bands.png) |
-| **Settings: local API and token** | **Every keying action is confirmed** |
-| ![Connection settings](screenshots/rdAgent/settings-connection.png) | ![Operate confirmation](screenshots/rdAgent/operate-confirm.png) |
+
+Screenshots and install notes for each program are in the [rdSuite README](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite#readme).
 
 ## Registration
 

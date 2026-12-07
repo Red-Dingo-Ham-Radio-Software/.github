@@ -9,7 +9,7 @@ Ham radio software developed by Oliver Bross, OM0RX. Downloads are in [rdSuite â
 | **rdCluster** | DX cluster client with logbook status for every spot | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCluster-2.0.0) | |
 | **rdCat** | CAT and rigctld bridge for FlexRadio and SmartLink | | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdCat-2.0.0) | |
 | **rdBridge** | Two-way sync between RUMlog and Wavelog | | [2.0.1](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdBridge-2.0.1) | |
-| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.10.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.10.0) | | |
+| **rdAgent** | Remote station agent for transceiver, amplifier and tuner | [3.11.13](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdAgent-3.11.13) | | |
 | **rdNexus** | All-mode operations centre (free, GPL, [source](https://github.com/Red-Dingo-Ham-Radio-Software/om0rx-rdNexus)) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) | [2.0.0](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite/releases/tag/rdNexus-2.0.0) |
 
 Screenshots and install notes for each program are in the [rdSuite README](https://github.com/Red-Dingo-Ham-Radio-Software/rdSuite#readme).
